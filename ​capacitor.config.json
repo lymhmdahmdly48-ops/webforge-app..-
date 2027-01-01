@@ -1,0 +1,8 @@
+{
+  "appId": "com.webforge.myapp",
+  "appName": "WebForge",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
